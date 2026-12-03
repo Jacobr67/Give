@@ -1,0 +1,19 @@
+CREDITS AND LICENSE - Give 1.0.0 (mod for EdenMods)
+===================================================
+
+AUTHOR
+- Give (code, documentation): Jacob Rasmussen.
+
+LICENSE
+- Give: All rights reserved unless stated otherwise.
+
+THIRD-PARTY SOFTWARE
+- None bundled in this mod. It requires EdenMods (Eden Mod Loader 0.7.2+), which bundles
+  ASM 9.7.1 under the BSD-3-Clause license (see CREDITS-LICENSE.txt in the loader download).
+
+GAME CONTENT AND AFFILIATION
+- No Osaris Games files are included in this download. No game files are copied, modified or redistributed.
+- The menu draws the item pictures with the game's own renderer, from your own installation, while you play.
+- No sounds, images or models are included in this mod.
+- Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.

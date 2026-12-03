@@ -1,0 +1,14 @@
+{
+  "id": "give",
+  "name": "Give (1.11)",
+  "version": "1.0.0",
+  "author": "Jacob Rasmussen",
+  "description": "Press F7 in your own singleplayer world: a menu shows every item, block and resource in the game with its picture. Search by typing, pick 1, 10, 100 or a full stack, click an item and it is in your bag. Only gives what fits. Code in the mod's jar (needs Eden Mod Loader 0.7.2+).",
+  "loaderApi": 2,
+  "minLoaderVersion": "0.7.2",
+  "singleplayerOnly": true,
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "entrypoint": "give.GiveMod"
+}
